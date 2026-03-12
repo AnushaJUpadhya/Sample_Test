@@ -25,6 +25,7 @@ async Task RunAsync()
         Console.WriteLine("4) Remove task");
         Console.WriteLine("5) Save tasks");
         Console.WriteLine("6) Load tasks");
+        Console.WriteLine("7) List task - Show more details");
         Console.WriteLine("0) Exit");
         Console.Write("Choose an option: ");
 
@@ -49,6 +50,9 @@ async Task RunAsync()
                 break;
             case "6":
                 await LoadAsync();
+                break;
+            case "7":
+                ListTasks(); 
                 break;
             case "0":
                 Console.WriteLine("Goodbye!");
