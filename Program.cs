@@ -55,7 +55,7 @@ async Task RunAsync()
                 ListTasks(); 
                 break;
             case "0":
-                Console.WriteLine("Goodbye!");
+                Console.WriteLine("Goodbyeeeee!");
                 return;
             default:
                 Console.WriteLine("Unknown option.");
